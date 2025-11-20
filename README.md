@@ -26,8 +26,7 @@ O aplicativo permite:
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/NicolasVMarques/app-estoque-iphones
-```
+git clone https://github.com/geovanealexandre26-stack/Projeto-Android-React-Native
 
 2. **Entre na pasta do projeto:**
 ```bash
